@@ -1,0 +1,13 @@
+{
+  "summary": "A brief overall summary of the code review",
+  "comments": [
+    {
+      "file": "The file path the comment refers to",
+      "line": "The line number in the diff where the comment applies",
+      "severity": "critical | warning | suggestion | nitpick",
+      "category": "bug | security | performance | readability | maintainability | style | best-practice | other",
+      "comment": "The review comment explaining the issue or suggestion",
+      "suggestion": "(Optional) A code suggestion to fix the issue"
+    }
+  ]
+}
